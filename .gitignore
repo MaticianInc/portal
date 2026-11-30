@@ -3,3 +3,4 @@ scripts/
 .wrangler/
 docker/
 .vscode
+.direnv/
